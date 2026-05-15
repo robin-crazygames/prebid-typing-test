@@ -9,7 +9,7 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "devDependencies": {
-    "prebid.js": "^11.11.0",
+    "prebid.js": "11.12.0",
     "typescript": "^6.0.3"
   }
 }
